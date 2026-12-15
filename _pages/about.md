@@ -87,7 +87,7 @@ My research interest lies in the application of image processing and machine lea
 
 ## 2026
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Submitted to GeoHealth</div><img src='images/2026_Zenodo_GRASP_mortality.png' alt="PM2.5-attributable mortality and socioeconomic exposure disparities in Ghana" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Submitted to GeoHealth</div><img src='images/2026_GRASP_Health_ESS.png' alt="PM2.5-attributable mortality and socioeconomic exposure disparities in Ghana" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 *Long-Term Spatiotemporal Trends in PM2.5-Attributable Mortality and Socioeconomic Exposure Disparities in Ghana*
