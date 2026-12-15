@@ -43,6 +43,7 @@ My research interest lies in the application of image processing and machine lea
 
 <div class="scrollable">
   <ul>
+    <li><strong>2026.12</strong>: The <a href="https://doi.org/10.22541/essoar.15013990/v1">preprint</a> for our recent study on long-term PM<sub>2.5</sub>-attributable mortality and socioeconomic exposure disparities in Ghana is now available! </li>
     <li><strong>2026.11</strong>: Our collaborative work on evaluating low-cost optical PM sensors under dust-influenced conditions in West Africa is <a href="https://doi.org/10.1038/s44407-026-00117-x">published</a> in <strong>npj Clean Air</strong>! </li>
     <li><strong>2026.11</strong>: My work on generating multi-decadal spatiotemporal particulate matter using machine learning is <a href="https://doi.org/10.5194/amt-19-7231-2026">published</a> in <strong>Atmospheric Measurement Techniques</strong>! </li>
     <li><strong>2026.10</strong>: <a href="https://doi.org/10.1021/acs.estlett.6c00610">Co-authored paper</a> on the effects of NYC Congestion pricing on local air quality published in <strong>ES&T Letters</strong>! </li>
