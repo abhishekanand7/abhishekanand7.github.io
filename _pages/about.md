@@ -87,6 +87,21 @@ My research interest lies in the application of image processing and machine lea
 
 ## 2026
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Submitted to GeoHealth</div><img src='images/2026_Zenodo_GRASP_mortality.png' alt="PM2.5-attributable mortality and socioeconomic exposure disparities in Ghana" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+*Long-Term Spatiotemporal Trends in PM2.5-Attributable Mortality and Socioeconomic Exposure Disparities in Ghana*
+
+**Abhishek Anand\***, Joe Adabouk Amooli, Selina Amoah, Daniel M. Westervelt
+
+[**Preprint available**](https://doi.org/10.22541/essoar.15013990/v1)
+
+Combining high-resolution air pollution estimates with demographic, health, and socioeconomic data, this study estimates approximately 239,000 PM2.5-attributable deaths in Ghana during 2005–2025. It reveals increasing adult mortality despite relatively stable pollution levels, alongside higher exposure and attributable mortality rates among lower-wealth groups.
+
+</div>
+</div>
+
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Dataset · Zenodo · 2026</div><img src='images/2026_Zenodo_GRASP_mortality.png' alt="Gridded PM2.5 mortality Ghana" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
